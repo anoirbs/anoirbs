@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1F3864&height=160&section=header&text=Mohamed%20Anoir%20Ben%20Slama&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Team%20Lead%20%C2%B7%20Web%20Development%20%C2%B7%20DevOps&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1F3864&height=160&section=header&text=Mohamed%20Anoir%20Ben%20Slama&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20Project%20Manager%20%C2%B7%20Web%20Development%20%C2%B7%20DevOps&descAlignY=58&descSize=18" />
 
-<a href="https://www.linkedin.com/in/ben-slama-mohamed-anoir/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:anoir.benslama@outlook.com"><img src="https://img.shields.io/badge/Email-1F3864?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Tunis,_Tunisia-333333?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<a href="https://linkedin.com/in/ben-slama-mohamed-anoir/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mohamedanoirbenslama@gmail.com"><img src="https://img.shields.io/badge/Email-1F3864?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Sousse,_Tunisia-333333?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a **Full Stack Developer and Team Lead** with 3+ years of experience designing, building, and shipping production web applications end to end — from React/Angular front ends to Node.js/NestJS and Java/Spring Boot back ends, deployed on cloud-native infrastructure.
+I'm a **Full-Stack Developer and Project Manager** with 3+ years of experience designing, building, and shipping production web applications end to end — from React/Angular front ends to Node.js/NestJS and Java/Spring Boot back ends, deployed on cloud-native infrastructure.
 
 I've led backend migrations from monolithic architectures to Kubernetes-based microservices, and built distributed database infrastructure for high availability.
 
@@ -99,7 +99,7 @@ Applying SOLID principles, clean code practices, and established design patterns
 
 ## Let's Connect
 
-📫 **anoir.benslama@outlook.com** &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ben-slama-mohamed-anoir/) &nbsp;·&nbsp; 📍 Tunis, Tunisia
+📫 **mohamedanoirbenslama@gmail.com** &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/ben-slama-mohamed-anoir/) &nbsp;·&nbsp; 📍 Sousse, Tunisia
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1F3864&height=100&section=footer" />
 
